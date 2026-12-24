@@ -1,0 +1,22 @@
+{
+  "name": "versatone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Palmy Flask Studio — a full-stack AI music creation studio",
+  "workspaces": [
+    "web",
+    "mobile",
+    "backend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace web && npm run build --workspace mobile && npm run build --workspace backend",
+    "typecheck": "npm run typecheck --workspace web && npm run typecheck --workspace mobile && npm run typecheck --workspace backend"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.33"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

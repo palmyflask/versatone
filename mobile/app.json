@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Versatone",
+    "slug": "versatone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#111214"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.palmyflask.versatone"
+    },
+    "android": {
+      "package": "com.palmyflask.versatone",
+      "adaptiveIcon": {
+        "backgroundColor": "#111214"
+      }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
