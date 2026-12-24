@@ -1,0 +1,32 @@
+{
+  "name": "versatone-backend-gateway",
+  "version": "1.0.0",
+  "description": "Versatone open-source AI music studio backend gateway (Palmy Flask LLC / Palmy Flask Studio)",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.1",
+    "@fastify/multipart": "^9.0.1",
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.0",
+    "jose": "^5.9.6",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "pino-pretty": "^13.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "author": "Jayden Imel <palmyflask@outlook.com> (Palmy Flask LLC)"
+}
